@@ -1,4 +1,7 @@
 # Blender OpenXR Hand Rigging
+
+# I think this entire writeup might be outdated by now, so read it with that in mind.
+
  How to rig VR hand meshes in Blender for OpenXR & Godot
 
 https://github.com/ClonedPuppy/Blender_OpenXR_Hand_Rigging/assets/1387713/47b8cca0-4f1a-49a8-b223-b3b573036ac3
